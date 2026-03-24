@@ -1,0 +1,19 @@
+# Figure 추출 (Surya)
+surya-ocr
+pdf2image
+Pillow
+numpy
+
+# Figure 추출 (LayoutParser 비교용)
+layoutparser
+layoutparser[ocr]
+pytesseract
+opencv-python-headless
+
+# PDF 처리
+PyMuPDF>=1.24.0
+
+# 메타데이터 및 QA 생성
+openai>=1.30.0
+tqdm>=4.66.0
+python-dotenv>=1.0.0
